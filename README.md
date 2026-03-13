@@ -34,15 +34,8 @@ I am a passionate developer focused on building web solutions and software. Curr
 
 ---
 
-### 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical)
-
----
-
 ### 📫 Connect with me
-- **LinkedIn:** [Your LinkedIn Profile Link]
-- **Email:** [Your Email Address]
+- **Email:** [hassaine.abdelhafidh@gmail.com]
 
 ---
 *💡 "Programming isn't just about writing code; it's about solving problems."*
